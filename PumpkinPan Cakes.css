@@ -1,0 +1,148 @@
+.div1{
+     height:300px;
+     width:100%;
+     border:solid 2px none;
+     margin-top: 100px;
+}
+.logo{
+    margin-top: 2%;
+    font-size: 200px;
+     text-align: center;
+     background-image: url("https://www.allrecipes.com/thmb/mTRbLQqZ9q0J3UBjmfi4kNUrmJ4=/282x188/filters:no_upscale():max_bytes(150000):strip_icc()/17036-pumpkin-pancakes-vat-1228-4x3-LSH-0f7bc8d12545476c97d2498f20c1b736.jpg");
+     background-size: cover;
+     background-clip: text;
+     color:transparent;
+     animation:animate 5s linear infinite;
+    }
+    @keyframes animate{
+        to{
+            background-position-x: -500px ;
+        }
+    }
+    .div2{
+        height:700px;
+        width:80%;
+        margin-left: 15%;
+        border:solid 2px none;
+    }
+    a1{
+        font-size: 50px;
+
+    }
+    a2{
+        font-size: 20px;
+    }
+    .img1{
+        margin-left: 10%;
+    }
+    .div3{
+         height:400px;
+         width:60%;
+         border : solid 2px none;
+         display:grid;
+        grid-template-columns: repeat(3,auto);
+        margin-left: 15%;
+        
+    }
+    .sub{
+        height:100px;
+        width:100px;
+        border: solid 2px none;
+        
+    }
+    a3{
+        font-size: 20px;
+    }
+    a4{
+        font-size: 20px;
+        /* font-weight: 900; */
+    }
+    .div4{
+        height:900px;
+        width: 70%;
+        border:solid 2px none;
+        font-size: 30px;
+        margin-left:15%;
+    }
+    a6{
+        font-size: 40px;
+    }
+    a7{
+
+        font-size: 30px;
+    }
+    a9{
+        font-size: 30px;
+    }
+.div5{
+    height:550px;
+    width:70%;
+    border:solid 2px none;
+    margin-left: 15%;
+}
+
+
+b1{
+font-size: 40px;
+}
+b2{
+    font-size: 20px;
+}
+b3{
+    font-size: 40px;
+}
+
+.div6{
+    height:700px;
+    width:70%;
+    border:solid 2px none;
+    margin-left: 15%;
+}
+b4{
+    font-size: 30px;
+}
+b5{
+    font-size: 25px;
+}
+.div7{
+    height:850px;
+    width:70%;
+    border:solid 2px none;
+    margin-left: 15%;
+
+}
+
+b7{
+    font-size: 25px;
+}
+.div8{
+     height:750px;
+    width:70%;
+    border:solid 2px none;
+    margin-left: 15%;
+}
+.div9{
+     height:700px;
+    width:70%;
+    border:solid 2px none;
+    margin-left: 15%;
+}
+.ad10{
+    height:350px;
+    width:70%;
+    margin-left: 15%;
+    border: solid 2px white;
+    background-color: antiquewhite;
+
+    
+}
+c1{
+    font-size: 60px;
+    /* margin-left: 20px; */
+    margin-top:30px;
+    
+}
+p25{
+    font-size:30px;
+    
+}

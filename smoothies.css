@@ -1,0 +1,106 @@
+.con1{
+
+    height:300px;
+    width:100%;
+    border:solid 2px none;
+}
+
+.logo{
+
+
+     height:300px;
+    width:50%;
+    border:solid 2px none;
+    margin-left: 25%;
+    /* position: fixed; */
+
+
+
+}
+
+.search{
+
+font-size: 30px;
+margin-left: 150px;
+}
+z1{
+    font-size: 170px;
+    color:orange;
+}
+.bi{
+    margin-left:50px;
+    font-size: 170px;
+    color:orange;
+
+}
+a{
+     color:none;
+    text-decoration: none;
+}
+
+.con2{
+height:400px;
+width:50%;
+border:solid 2px none;
+margin-top: 30px;
+margin-left:400px
+}
+
+.con3{
+    height:900px;
+    width:100%;
+    border:solid 2px none;
+    margin-top:30px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+.smoothie-card{
+    margin-left: 40px;
+    margin-top: 20px;
+    height:400px;
+    width:350px;
+    border:solid 2px none;
+}
+.img{
+    height:300px;
+    width:100%;
+
+}
+p1{
+    font-size: 30px;
+    margin-left: 20px;
+    
+}
+p2{
+    font-size: 30px;
+     margin-left: 20px;
+}
+p3{
+    font-size: 20px;
+     margin-left: 20px;
+}
+p4{
+    font-size: 30px;
+     margin-left: 20px;
+}
+p5{
+    font-size: 30px;
+     /* margin-left: 20px; */
+}
+p6{
+        font-size: 30px;
+
+}
+p7{
+     font-size: 30px;
+}
+p8{
+     font-size: 30px;
+}
+p9{
+     font-size: 30px;
+}
+p10{
+     font-size: 30px;
+}

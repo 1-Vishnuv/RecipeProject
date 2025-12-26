@@ -1,0 +1,155 @@
+.l1{
+    height:900px;
+    width:100%;
+    border:solid 2px white;
+    display:flex;
+}
+.l2{
+    height:900px;
+    width:50%;
+    border:solid 2px white;
+
+}
+.l3{
+    height:900px;
+    width:100%;
+}
+.l4{
+
+     height:900px;
+    width:50%;
+    border:solid 2px white ;
+
+}
+p1{
+    font-size:100px;
+    color:orange;
+    
+    margin-top: 300px;
+    margin-left:50px;
+}
+.login{
+
+    height:90px;
+    width:150px;
+    border:solid 2px white;
+    font-size:60px;
+    margin-left: 200px;
+    margin-top: 100px;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+}
+
+.container {
+    text-align: center;
+    width: 350px;
+}
+
+.logo {
+    color: orange;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.login-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    
+}
+
+.login-btn1 {
+    width: 50%;
+    padding: 12px;
+    margin-left: 200px;
+    /* margin: 8px 0; */
+    border: 1px solid wheat;
+    background: silver;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+
+.login-btn1:hover {
+    background-color: black;
+    color:white;
+
+}
+a{
+    text-decoration: none;
+}
+.login-btn2{
+    width: 50%;
+    padding: 12px;
+    margin-left: 200px;
+    /* margin: 8px 0; */
+    border: 1px solid wheat;
+    background: silver;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+.login-btn2:hover {
+    background-color: darkblue;
+    color:white;
+}
+
+.login-btn3 {
+    width: 50%;
+    padding: 12px;
+    margin-left: 200px;
+    /* margin: 8px 0; */
+    border: 1px solid wheat;
+    background: silver;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+.login-btn3:hover {
+    background-color: blue;
+    color:white;
+}
+
+.login-btn i {
+    font-size: 20px;
+}
+
+.signup-text {
+    margin-top: 50px;
+    font-size: 14px;
+
+     margin-left:300px;
+}
+
+.signup-text a {
+    color: blue;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+   
+}

@@ -1,0 +1,686 @@
+*{
+    padding:0%;
+    margin:0%;
+    box-sizing: border-box;
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 100px;
+  }
+}
+
+.search-results {
+    position: absolute;
+    top: 100px; /* below navbar */
+    left: 200px;
+    width: 400px;
+    background: white;
+    border: 1px solid #e8a9a9;
+    max-height: 300px;
+    overflow-y: auto;
+    display: none;
+    z-index: 9999;
+}
+
+.search-item {
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border-bottom: 1px solid #735887;
+}
+
+.search-item:hover {
+    background-color: #631d1d;
+}
+
+
+
+
+
+
+
+
+
+/* @media (max-width: 768px) {
+
+    .search {
+        display: none;
+    }
+} */
+.nav{
+    position:fixed;
+    border:solid 2px white;
+    font-size: 60px;
+    margin-top: 0px;
+    margin-left:0px;
+    background-color: white;
+    color:Orange;
+    cursor:pointer;
+    height: 100px;
+    width:100vw;
+     z-index: 9999; 
+}
+a1{
+    font-size: 20px;
+    margin-left: 70px;
+}
+a2{
+    font-size: 30px;
+    margin-left: 70px;
+}
+.search{
+    font-size: 40px;
+    margin-left:200px;
+}
+l{
+    margin-left:150px;
+    font-size:50px;
+    
+}
+si{
+    margin-left:50px;
+}
+.img1{
+    margin-top:110px;
+    width:100%;
+
+}
+
+.nav1{
+    border:solid 2px white;
+    margin-top:20px;
+    font-size: 30px;
+    background-color: blue;
+    color:white; 
+    height:70px;
+    display:flex;
+    align-items:center;   
+    justify-content: space-around; 
+}
+
+c{
+    color:yellow;
+    font-weight: 600;
+}
+p1{
+    color:black;
+
+}
+.main1{
+    /* border:solid 5px red; */
+    display:flex;
+}
+.container1{
+    height:900px;
+    width:100%;
+    border:solid 2px white;
+    display:flex;
+    margin-top:40px;
+}
+.child1{
+    height:870px;
+    width:60%;
+    border:solid 2px white;
+
+}
+.subchild1{
+    height:850px;
+    width :90%;
+    margin-left: 70px;
+
+}
+.child2{
+    height:870px;
+    width:40%;
+    border :solid 2px white;
+}
+
+p4{
+    font-size: 40px;
+    margin-left: 20px;
+    margin-top: 30px;
+    color:darkgoldenrod;
+}
+.item1{
+    border: solid 3px white;
+    display:flex;
+    border-bottom:solid 3px wheat;
+}
+.img2{
+
+    height:145px;
+    width:200px;
+    margin-top:20px;
+    
+    
+}
+.text1{
+    margin-top:50px;
+}
+.item2{
+    display:flex;
+
+
+}
+.content1{
+
+    border-bottom:solid wheat;
+}
+.img3{
+    height:145px;
+    width:200px;
+
+}
+.text2{
+    margin-top:30px;
+
+}
+.text3{
+ margin-top:50px;
+}
+.img4{
+    height:145px;
+    width:200px;
+    margin-top:40px;
+
+}
+.item3{
+    display:flex;
+    border-bottom: solid wheat;
+}
+.text4{
+    margin-top:50px;
+}
+.last1{
+    border-bottom: solid wheat;
+
+display:flex;
+}
+.img5{
+    height:145px;
+    width:200px;
+    margin-top:40px;
+}
+.t2{
+    margin-top:50px;
+}
+.t1{
+    margin-top:50px;
+}
+.ad1{
+
+    height:300px;
+    width:600px;
+    border:solid 2px black;
+    margin-left: 30%;
+
+}
+.adi{
+    height:300px;
+    width:600px;
+    cursor:pointer;
+
+}
+a{
+    text-decoration: none;
+}
+.next1{
+    height:500px;
+    width:1600px;
+    border:solid 2px white;
+   
+}
+.logo1{
+    height:400px;
+    width:1000;
+    border: solid 2px white;
+    color:orange;
+    font-size:60px;
+    margin-left: 30px;
+    margin-top:0px;
+     display:flex;
+}
+.gif1{
+    height:400px;
+    width:100%;
+    border:solid 2px white;
+
+}
+
+.imggif1{
+    height:400px;
+    width:100%;
+}
+.king{
+    height:300px;
+    width:270px;
+}
+.cart1{
+    height:1100px;
+    width:100%;
+    border:solid 2px white;
+    /* display:flex; */
+    position:relative;
+}
+.trending{
+    font-size: 40px;
+    margin-left: 30px;
+    text-decoration-line: underline;
+    color:red;
+}
+
+z2{
+
+    font-size: 40px;
+    margin-left: 500px;
+}
+
+.maincart1{
+
+   height:900px;
+    width:100%;
+    border:solid 2px white;
+    /* display:flex; 
+    justify-content: center;
+    flex-wrap: wrap ;
+    gap:20px; */
+
+}
+.maincart2{
+     height:450px;
+    width:100%;
+    border:solid 2px white;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.maincart3{
+     height:450px;
+    width:100%;
+    border:solid 2px white;
+    display: flex;
+    justify-content: space-evenly;
+    /* margin-left: -20px; */
+
+
+}
+
+
+.cart2{
+    height:300px;
+    width:400px;
+    border:solid 2px white;
+     position:relative;
+    
+}
+.cart3{
+    height:300px;
+    width:400px;
+    border:solid 2px white;
+     position:relative;
+}
+.cart4{
+    height:300px;
+    width:400px;
+    border:solid 2px white;
+     position:relative;
+}
+.cart5{
+    height:300px;
+    width:400px;
+    border:solid 2px white;
+     position:relative;
+}
+.cart6{
+    height:300px;
+    width:400px;
+    border:solid 2px white;
+     position:relative;
+}
+.cart7{
+    height:300px;
+    width:400px;
+    border:solid 2px white;
+     position:relative;
+}
+.carttext1{
+    font-size:25px;
+}
+.carttext2{
+    font-size:25px;
+}
+.carttext3{
+    font-size:25px;
+}
+.carttext4{
+    font-size:25px;
+}
+.carttext5{
+    font-size:25px;
+}
+.carttext6{
+    font-size:25px;
+}
+a{
+
+    text-decoration: none;
+}
+.s1{
+
+    height:200px;
+    width:1200px;
+    border:solid 2px white;
+    margin-top:30px;
+    margin-left: 300px;
+    display:flex;
+
+
+}
+.bi1{
+ color: green;
+ 
+ 
+}
+c1{
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.search1{
+    height:40px;
+    width:400px;
+    margin-left:-350px;
+    margin-top: 100px;
+    font-size: 30px;
+    border-color: black;
+    /* border-radius: 10%; */
+        
+}
+.search2{
+    height:40px;
+    margin-top: 100px;
+    width:70px;
+
+}
+.pop1{
+    width:550px;
+    height:200px;
+    border:solid 2px white;
+    margin-left: 100px;
+}
+.pop2{
+    margin-top:30px;
+    font-size: 30px;
+}
+.chicken{
+
+    margin-left: 20px;
+    font-size: 30px;
+    height:60px;
+    width:150px;
+    background-color: red;
+    color:white;
+    border-radius:50%;
+    cursor: pointer;
+
+}
+
+.chicken:hover{
+
+background-color: rgb(60, 113, 114);
+}
+.smoothi{
+     /* margin-left: 20px; */
+    font-size: 30px;
+    height:60px;
+    width:150px;
+    background-color: red;
+    color:white;
+    border-radius:50%;
+    cursor:pointer;
+}
+.smoothi:hover{
+
+background-color: rgb(60, 113, 114);
+}
+.pancake{
+     /* margin-left: 20px; */
+    font-size: 30px;
+    height:60px;
+    width:150px;
+    background-color: red;
+    color:white;
+    border-radius:50%;
+    cursor:pointer;
+}
+.pancake:hover{
+    background-color: rgb(60, 113, 114);
+
+}
+.cookie{
+
+    margin-left: 20px;
+    font-size: 30px;
+    height:60px;
+    width:150px;
+    background-color: red;
+    color:white;
+    border-radius:50%;
+}
+.egg{
+
+    font-size: 30px;
+    height:60px;
+    width:150px;
+    background-color: red;
+    color:white;
+    border-radius:50%;
+}
+.pop3{
+    height:800px;
+    width:1500px;
+    border: solid 15px orange;
+    margin-left: 100px;
+    display: flex;
+}
+c2{
+
+    font-size: 40px;
+    font-weight: 800px;
+    color: gold;
+    margin-top: 20px;
+    margin-left: 20px;
+
+}
+.pop4{
+    height:750px;
+    width:50%;
+     border: solid 15px white;
+}
+c3{
+    font-size: 30px;
+}
+
+.kin{
+    font-size: 150px;
+    margin-left: 70px;
+    color: orange;
+}
+.pop5{
+
+    height:750px;
+    width:50%;
+     border: solid 15px white;
+}
+
+c5{
+    font-size: 40px;
+    color: gold;
+    margin-left: 30px;
+    
+}
+c6{
+    font-size: 20px;
+}
+c7{
+font-size: 25px;
+margin-left: 30px;
+color:red;
+letter-spacing: 1px;
+}
+c8{
+    margin-left: 30px;
+    font-size: 30px;
+    color:red;
+    
+}
+c9{
+    font-size: 20px;
+    margin-left: 180px;
+   color:red; 
+}
+.img10{
+    margin-left: 350px;
+    /* margin-top: 20px; */
+}
+
+.img11{
+    height:500px;
+    width:100%;
+    border:solid 2px none;position: relative;
+
+}
+.pop6{
+    height:350px;
+    width:550px;
+    border:solid 2px none;
+    margin-top: -450px;
+    position: absolute;
+    margin-left: 100px;
+    background-color: white;
+    text-align: center;
+
+    border-radius:20%;
+ 
+}
+d1{
+    margin-left: 50px;
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color:cadetblue;
+}
+d2{
+    /* margin-left: 40px; */
+    font-size: 40px;
+}
+d3{
+font-size: 30px;
+}
+
+.play{
+    margin-left: 20%;
+    height:500px;
+    width:60%;
+    border:solid 2px;
+    border-radius: 10%;
+}
+
+.chicken1{
+    height:900px;
+    width:100%;
+    border:solid 2px none;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    text-decoration: none;
+
+}
+.chicken-card{
+    margin-left: 20px;
+    margin-top: 30px;
+     position:relative;
+}
+.smoothie-card{
+     position:relative;
+}
+.smoothies1{
+    height:900px;
+    width:100%;
+    border: solid 2px none;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    
+}
+p1{
+    color:blue;
+    margin-left:30px
+}
+.img{
+    margin-left: 20px;
+    margin-top:20px
+    
+}
+.smoothie-name{
+    margin-left: 30px;
+
+}
+
+.pancakes1{
+    height:900px;
+    width:100%;
+    border:solid 2px none;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+
+
+
+
+
+/* CODE */
+
+
+
+.fav-btn {
+    /* position: absolute; */
+    top: 10px;
+    right: 10px;
+    font-size: 50px;
+    color: red;
+    cursor: pointer;
+    z-index: 100;
+    margin-left: 100px;
+    top: 20px;
+}
+
+.fav-btn.active {
+    color: red;
+    
+}
+
+
+.div1{
+     height:300px;
+     width:100%;
+     border:solid 2px none;
+     margin-top: 100px;
+}
+.logo{
+    margin-top: 2%;
+    font-size: 200px;
+     text-align: center;
+     background-image: url("https://www.shutterstock.com/image-illustration/illustrated-design-about-rainbow-colors-260nw-2073361034.jpg");
+     background-size: cover;
+     background-clip: text;
+     color:transparent;
+     animation:animate 5s linear infinite;
+    }
+
+
+@keyframes animate{
+        to{
+            background-position-x: -1800px ;
+        }
+    }
+

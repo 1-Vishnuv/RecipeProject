@@ -1,0 +1,131 @@
+.lead1{
+    height:900px;
+    width:100%;
+    border:solid 2px white;
+
+}
+.a1{
+    font-size: 50px;
+    margin-top: 50px;
+    margin-left: 400px;
+    color: black;
+
+}
+.a2{
+    font-size:40px;
+    /* margin-top: 50px; */
+    margin-left: 400px;
+    color: black;
+}
+.a3{
+    font-size:30px;
+     margin-left: 400px;
+    color: black;
+
+}
+.img1{
+
+    margin-left: 400px;
+    height:600px;
+}
+.child1{
+
+     height:500px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+
+}
+ul{
+    font-size: 25px;
+}
+
+.lead2{
+
+    height:900px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+}
+a4{
+    margin-left: 100px;
+   font-size: 40px;
+}
+a5{
+    margin-left: 100px;
+   font-size: 30px;
+}
+.child2{
+
+
+    height:400px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+}
+.lead3{
+    height:900px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+
+}
+a9{
+
+    margin-left: 100px;
+   font-size: 50px;
+}
+a10{
+
+    margin-left: 100px;
+   font-size: 30px;
+}
+
+.child3{
+     height:600px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+}
+.lead4{
+    height:900px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+}
+b6{
+     margin-left: 100px;
+   font-size: 50px;
+}
+b7{
+     margin-left: 100px;
+   font-size: 30px;
+}
+
+.child4{
+      height:400px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+}
+.logo{
+
+
+     height:400px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+
+}
+z1{
+    font-size: 170px;
+    color:orange;
+}
+.bi{
+
+    margin-left:50px;
+    font-size: 170px;
+    color:orange;
+}
+
+

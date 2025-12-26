@@ -1,0 +1,55 @@
+.logo{
+
+
+     height:300px;
+    width:50%;
+    border:solid 2px white;
+    margin-left: 25%;
+    /* position: fixed; */
+
+
+
+}
+
+.search{
+
+font-size: 30px;
+margin-left: 200px;
+}
+z1{
+    font-size: 170px;
+    color:orange;
+}
+.bi{
+
+    margin-left:50px;
+    font-size: 170px;
+    color:orange;
+
+}
+a{
+     color:none;
+    text-decoration: none;
+}
+
+
+.child1{
+    height:700px;
+    width:100%;
+    border:solid 2px none;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.chicken-card{
+    height:300px;
+    width:300px;
+    border:solid 2px none;
+    margin-left: 30px;
+    margin-top: 20px;
+    
+    
+}
+
+p{
+    font-size: 20px;
+}

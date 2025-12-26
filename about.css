@@ -1,0 +1,102 @@
+.container1{
+    height:700px;
+    width:100%;
+    border:solid 3px white
+    ;
+    /* background-color:blanchedalmond; 
+    */
+    background-image: url("https://thumbs.dreamstime.com/b/emblem-314199472.jpg");
+    
+}
+
+h1{
+    margin-left:40%;
+    font-size:40px;
+    color:red;  
+}
+h2{
+    color:green;
+    font-weight: 700px;
+    font-size: 30px;;
+}
+p1{
+    font-size:30px;
+    color:Black;
+
+}
+.container2{
+    height:700px;
+    width:100%;
+    border:solid 2px red;
+}
+p2{
+    font-size: 30px;
+    color:brown;
+}
+p3{
+    font-size:40px;
+    color:green;
+}
+.container3{
+
+    border:solid 3px white;
+    height:500px;
+    width:100%;
+
+}
+p4{
+    font-size: 40px;
+    color:green;  
+}
+p5{
+    font-size:30px;
+}
+
+.container4{
+
+    height:1600px;
+    width:100%;
+    border: solid 2px white;
+}
+p7{
+    font-size:40px;
+    color:green;
+}
+p6{
+    font-size:30px;
+}
+p8{
+    font-size:40px;
+    color:green;
+
+}
+p9{
+    font-size:30px;
+
+}
+p10{
+    font-size:50px;
+    color:brown;
+}
+
+a1{
+    font-size:40px;
+}
+.img2{
+
+    height:50%;
+    width:50%;
+    margin-left: 300px;
+
+}
+a2{
+    font-size:30px;
+}
+a3{
+    font-size:30px;
+
+}
+a4{
+   font-size:30px; 
+}
+    

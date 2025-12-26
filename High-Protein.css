@@ -1,0 +1,155 @@
+.div1{
+    height:200px;
+    width:100%;
+    border:solid 2px none;
+    margin-top: 150px;
+    background-color: rgb(201, 194, 186);
+}
+.div2{
+    height:200px;
+    width:50%;
+     border:solid 2px none;
+     margin-left: 20%;
+     cursor:pointer;
+
+}
+.div3{
+
+     height:750px;
+    width:70%;
+    border:solid 2px none;
+    margin-top: 30px;
+    margin-left: 15%;
+     
+}
+a1{
+    font-size: 50px;
+}
+a2{
+    font-size: 20px;
+}
+.img1{
+    height:590px;
+    width:70%;
+
+}
+.div4{
+
+    height:900px;
+    width:70%;
+    border:solid 2px none;
+    margin-top: 30px;
+    margin-left: 15%;
+     
+}
+a4{
+    font-size: 40px;
+}
+a5{
+    font-size: 20px;
+    margin-left:20px;
+}
+a6{
+    font-size: 20px;
+    margin-left:20px;
+}
+a7{
+    font-size: 20px;
+    margin-left:20px;
+}
+a8{
+    font-size: 20px;
+    margin-left:20px;
+}
+a9{
+    font-size:40px;
+}
+a10{
+    font-size: 30px;
+}
+c1{
+     font-size:40px;
+}
+c2{
+    font-size:30px;
+}
+c3{
+    font-size:30px;
+}
+.div5{
+    height:300px;
+    width:50%;
+    margin-left:15%;
+    border:solid 2px none;
+    margin-top:5%;
+    background-color: rgb(61, 131, 150);
+    
+}
+b1{
+    font-size: 40px;
+}
+.main{
+    height:150px;
+    width:100%;
+    border:solid 2px none;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.cal{
+    height:150px;
+    width:150px;
+    border:solid 2px none;
+    font-size: 30px;
+}
+.fat{
+    height:150px;
+    width:150px;
+    border:solid 2px none;
+     font-size: 30px;
+}
+.carbs{
+    height:150px;
+    width:150px;
+    border:solid 2px none;
+     font-size: 30px;
+}
+.protein{
+    height:150px;
+    width:150px;
+    border:solid 2px none;
+     font-size: 30px;
+}
+.con1{
+
+    height:300px;
+    width:100%;
+    border:solid 2px none;
+}
+
+.logo{
+
+
+     height:300px;
+    width:50%;
+    border:solid 2px none;
+    margin-left: 25%;
+    /* position: fixed; */
+
+
+
+}
+z1{
+    font-size: 170px;
+    color:orange;
+}
+.bi{
+
+    margin-left:50px;
+    font-size: 170px;
+    color:orange;
+
+}
+a{
+     color:none;
+    text-decoration: none;
+}
