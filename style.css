@@ -5,10 +5,15 @@
 }
 @media (max-width: 768px) {
   body {
-    font-size: 16px;
-    padding: 100px;
+    font-size: 14px;
+    padding: 0;
   }
 }
+
+html, body {
+  overflow-x: hidden;
+}
+
 
 .search-results {
     position: absolute;
@@ -599,6 +604,7 @@ font-size: 30px;
     margin-left: 20px;
     margin-top: 30px;
      position:relative;
+     
 }
 .smoothie-card{
      position:relative;
@@ -631,6 +637,7 @@ p1{
     border:solid 2px none;
     display:grid;
     grid-template-columns: repeat(4,1fr);
+    
 }
 
 
@@ -684,3 +691,158 @@ p1{
         }
     }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* code  */
+
+
+
+
+
+
+
+    /* ========================= */
+/* ✅ MOBILE RESPONSIVE FIX */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  /* BODY FIX */
+  body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  /* IMAGES FIX */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* NAVBAR FIX */
+  .nav {
+    font-size: 28px;
+    height: auto;
+    padding: 10px;
+  }
+
+  .search {
+    font-size: 18px;
+    margin-left: 0;
+    width: 90%;
+  }
+
+  l, si {
+    margin-left: 10px;
+    font-size: 20px;
+  }
+
+  /* REMOVE FIXED WIDTH SECTIONS */
+  .next1,
+  .pop3,
+  .s1 {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  /* CONTAINER STACKING */
+  .container1 {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .child1,
+  .child2 {
+    width: 100%;
+    height: auto;
+  }
+
+  .subchild1 {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  /* CART SECTIONS */
+  .maincart2,
+  .maincart3 {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+
+  .cart2,
+  .cart3,
+  .cart4,
+  .cart5,
+  .cart6,
+  .cart7 {
+    width: 90%;
+    height: auto;
+  }
+
+  /* GRID FIX (VERY IMPORTANT) */
+  .chicken1,
+  .smoothies1,
+  .pancakes1 {
+    grid-template-columns: repeat(1, 1fr);
+    height: auto;
+  }
+
+  /* SEARCH SECTION */
+  .s1 {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+
+  .search1 {
+    width: 90%;
+    margin: 20px 0;
+  }
+
+  .pop1 {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  /* BIG TEXT FIX */
+  .logo {
+    font-size: 80px;
+  }
+
+  .kin {
+    font-size: 60px;
+  }
+
+  /* VIDEO / IMAGE CENTER */
+  .play {
+    width: 90%;
+    margin-left: 5%;
+    height: auto;
+  }
+
+}
